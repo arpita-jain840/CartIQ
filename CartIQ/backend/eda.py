@@ -17,7 +17,6 @@ OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
 df = pd.read_csv(DATA_PATH)
 
 print("\n========== CARTIQ EDA REPORT ==========")
-print("\n========== CARTIQ EDA REPORT ==========")
 
 
 # 1. Basic information
